@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "image": "images/works/zicast.jpg",    "title": "زی‌کست",                  "category": "هویت بصری · برندینگ",   "accent": "#F2741F", "size": "tall" },
+    { "image": "images/works/namadideh.jpg",  "title": "استودیوهای نمادیده",      "category": "سوشال مدیا · برندینگ",   "accent": "#E8551C", "size": "tall" },
+    { "image": "images/works/brochure.jpg",   "title": "بروشور دیجیتال‌مارکتینگ", "category": "بروشور",                "accent": "#C98A3A", "size": "wide" },
+    { "image": "images/works/car.jpg",        "title": "مدیران‌خودرو · آریزو",    "category": "کمپین سوشال مدیا",      "accent": "#D8262B", "size": "third" },
+    { "image": "images/works/social.jpg",     "title": "محتوای شبکه‌های زی‌کست",  "category": "سوشال مدیا",            "accent": "#F2741F", "size": "third" }
+  ]
+}

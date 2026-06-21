@@ -1,0 +1,10 @@
+# تنظیمات Netlify — سایت ایستا، بدون مرحلهٔ build
+[build]
+  publish = "."
+  command = ""
+
+# کش بهتر برای تصاویر
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

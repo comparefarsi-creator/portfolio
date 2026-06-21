@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "image": "images/logos/namadideh.jpg", "title": "نمادیده",      "category": "استودیوی تولید صدا و تصویر", "accent": "#E8551C" },
+    { "image": "images/logos/kodakaneh.jpg", "title": "کودکانه",      "category": "پلتفرم برنامه‌های کودک",     "accent": "#284C8E" },
+    { "image": "images/logos/ejeh.jpg",      "title": "اجه",          "category": "نان و شیرینی سنتی",          "accent": "#128A45" },
+    { "image": "images/logos/bella.jpg",     "title": "بلابلا بوتیک", "category": "پوشاک و مد",                 "accent": "#2B2A26" }
+  ]
+}

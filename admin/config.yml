@@ -1,0 +1,72 @@
+# --- پیکربندی داشبورد آپلود (Decap CMS) ---
+# قبل از استفاده، خط repo را با نام کاربری و ریپازیتوری خودت پر کن. مثال: vahid-dorpa/portfolio
+backend:
+  name: github
+  repo: USERNAME/REPO     # <-- این را عوض کن
+  branch: main
+
+# محل ذخیرهٔ تصاویر آپلودی (پیش‌فرض)
+media_folder: "images"
+public_folder: "images"
+
+locale: "fa"
+
+collections:
+  - name: "works"
+    label: "نمونه‌کارها"
+    files:
+      - name: "works"
+        label: "فهرست نمونه‌کارها"
+        file: "data/works.json"
+        media_folder: "/images/works"
+        public_folder: "images/works"
+        fields:
+          - label: "کارها"
+            name: "items"
+            widget: "list"
+            label_singular: "کار"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "تصویر", name: "image", widget: "image" }
+              - { label: "عنوان", name: "title", widget: "string" }
+              - { label: "دسته‌بندی", name: "category", widget: "string", required: false }
+              - { label: "رنگ نشانه (کد رنگ)", name: "accent", widget: "string", default: "#A9883F", hint: "رنگِ غالبِ کار، مثل ‎#F2741F" }
+              - { label: "اندازهٔ کادر", name: "size", widget: "select", options: ["tall", "wide", "third"], default: "third" }
+
+  - name: "logos"
+    label: "لوگو و هویت"
+    files:
+      - name: "logos"
+        label: "فهرست لوگوها"
+        file: "data/logos.json"
+        media_folder: "/images/logos"
+        public_folder: "images/logos"
+        fields:
+          - label: "لوگوها"
+            name: "items"
+            widget: "list"
+            label_singular: "لوگو"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "تصویر", name: "image", widget: "image" }
+              - { label: "نام برند", name: "title", widget: "string" }
+              - { label: "توضیح کوتاه", name: "category", widget: "string", required: false }
+              - { label: "رنگ برند (کد رنگ)", name: "accent", widget: "string", default: "#A9883F" }
+
+  - name: "art"
+    label: "هنر دیجیتال"
+    files:
+      - name: "art"
+        label: "فهرست آثار"
+        file: "data/art.json"
+        media_folder: "/images/art"
+        public_folder: "images/art"
+        fields:
+          - label: "آثار"
+            name: "items"
+            widget: "list"
+            label_singular: "اثر"
+            fields:
+              - { label: "تصویر", name: "image", widget: "image" }
+              - { label: "عنوان", name: "title", widget: "string", required: false }
+              - { label: "رنگ غالب (کد رنگ)", name: "accent", widget: "string", default: "#A9883F" }

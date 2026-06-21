@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "image": "images/art/mandala.jpg", "accent": "#1E8FA0" },
+    { "image": "images/art/gold.jpg",    "accent": "#C49A3A" },
+    { "image": "images/art/calli1.jpg",  "accent": "#B07A2E" },
+    { "image": "images/art/calli2.jpg",  "accent": "#C9A93E" }
+  ]
+}
